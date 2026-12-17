@@ -17,8 +17,8 @@
 # ============================================================
 
 === 0. PAGE (browser tab + Google search) ===
-meta.title: SO+ · Estimates, site measurement, MB and bills for 20+ Taluka Panchayat works, for Gujarat AAEs
-meta.description: SO+ turns a short form into a ready Taluka Panchayat-format estimate, site measurement, kachu MB, bill and forwarding letter for CC Road, Paver Block, Compound Wall, Bore, Room and 20+ more works, as Excel and PDF. Built for Gujarat Taluka Panchayat AAEs.
+meta.title: SO+ · Estimates, 3D, site measurement, MB and bills for 32 Taluka Panchayat works, for Gujarat AAEs
+meta.description: SO+ turns a short form into a ready Taluka Panchayat-format estimate with drawing, steel BBS and 3D, site measurement, kachu MB, bill and forwarding letter for CC Road, Paver Block, Compound Wall, Bus Stand, Community Hall and 32 works in all, as Excel and PDF. Works offline. Built for Gujarat Taluka Panchayat AAEs.
 
 === 1. HEADER (top bar) ===
 header.brand_tagline: WORKS & ESTIMATES
@@ -31,19 +31,19 @@ header.cta: Start free
 
 === 2. HERO ===
 hero.badge: For Gujarat Taluka Panchayat AAEs
-hero.headline: Government-format estimates for *CC Road, Paver Block, Compound Wall, Bore, Room and 20+ works* in minutes
+hero.headline: Government-format estimates, 3D and bills for *32 village works*, in minutes
 hero.headline_more: Set up your items once in My Formats, then every estimate takes two minutes.
 hero.gujarati_line: ફોર્મ ભરો, એસ્ટિમેટ તૈયાર.
-hero.intro: Set up the items of each work once from the SOR. Then fill a short form: SO+ prepares the full estimate, site measurement, kachu MB, bill and forwarding letter, ready as Excel and PDF.
+hero.intro: Set up the items of each work once from your district SOR. Then fill a short form: SO+ prepares the full estimate with drawing and steel BBS, the 3D of the work, site measurement, kachu MB, bill and forwarding letter, ready as Excel and PDF.
 hero.cta_primary: Start free
 hero.cta_secondary: See a sample estimate
-hero.note: Works in your browser on phone or computer. Nothing to install. Start straight after sign-up. SO+ is free for now.
+hero.note: Works on phone or computer, even without internet. Install it as an app or use it in the browser. SO+ is free for now.
 hero.type_1: CC Road
 hero.type_2: Paver Block
 hero.type_3: Compound Wall
-hero.type_4: Bore & Pump
-hero.type_5: Bills & MB
-hero.type_6: Forwarding letters
+hero.type_4: 3D & AR
+hero.type_5: Steel BBS
+hero.type_6: Bills & MB
 
 === 3. SAMPLE PICTURE (Excel drawing next to the hero) ===
 sample.file_name: CC_Road_Estimate.xlsx
@@ -96,26 +96,26 @@ how.step3_text: Save the estimate. It stays in My Estimates on the dashboard: op
 
 === 6. FEATURES (9 cards) ===
 features.eyebrow: Features
-features.headline: Everything an AAE prepares for a small work
+features.headline: Everything an AAE prepares for a village work
 features.intro: From the first estimate to the final bill, in one place.
-features.1_title: 22 types of work
-features.1_text: CC Road, Paver Block, Gutter Line, Pipe Line, Compound Wall, Shed (MDM), Protection Wall, Bore and Pumping Machinery, Hand Pump, Havado, Room, Culverts, Smashan, Toilet, RWH, Sump, Water Tank, Parab, Damar Road and more, plus your own work.
-features.2_title: SOR rates built in
-features.2_text: Items use R&B and GWSSB SOR rates (including 1% labour cess), set up for each district from the SOR users upload, and each item shows its SOR reference.
-features.3_title: Gujarat locations & grant heads
-features.3_text: District → taluka → village lists, plus grant heads such as 15th and 16th Finance Commission (village, taluka and district level), 15% discretionary, ATVT, MP fund, DMF and more, written in Gujarati.
-features.4_title: Live total with GST
-features.4_text: See the estimate amount (18% GST included) change as you type. Paver Block also shows Brass.
-features.5_title: Bills & Measurement Book
-features.5_text: 21 No. P.A. Form, Bill and Completion Certificate in one file, and the kachu MB with For Records, from your estimate, a saved site measurement or a new site.
-features.6_title: Forwarding letters
-features.6_text: Letters for DEE R&B (Panchayat), DEE Nani Sinchai (Panchayat) and Audit, numbered one after the other, with the MB of each bill filled in.
-features.7_title: Site measurement
-features.7_text: Record what was built, with extra lines, a finger sketch and stamped photos (village, work, GPS, date and time). Check shows estimate and site amount and marks the work complete, incomplete or extra.
-features.8_title: Work diary
-features.8_text: Keep a daily diary of site visits, meetings and leave. Your estimates and bills for each day are counted for you.
-features.9_title: Phone or computer
-features.9_text: Runs in the browser on any phone or computer. PDFs use a Gujarati font so text prints correctly.
+features.1_title: 32 types of work
+features.1_text: CC Road, Paver Block, Gutter, Pipe Line, Compound Wall, Check Dam, Bore and Pump, Room, Library, Community Hall, Community Toilet, Bus Stand, Smashan, Water Tank, Pravesh Dwar, Tar Fencing and more, plus your own work.
+features.2_title: SOR of every district
+features.2_text: R&B SOR of all 33 districts (Ahmedabad and Rajkot city, Surat 1 and 2 too), GWSSB and Sinchai SOR, with lead from Statement-5. Each item shows its SOR reference.
+features.3_title: 3D of every structure
+features.3_text: Turn and zoom the work in 3D: brick, plaster, paint or steel view. Change a size in 3D and the estimate amount changes with it.
+features.4_title: AR on site
+features.4_text: See the work in its real size on the ground through the phone camera (Android and iPhone), at 1:1 or smaller.
+features.5_title: Drawing and steel BBS
+features.5_text: Plan, section and elevation with dimension lines for each work, and a bar bending schedule for every RCC part. Steel Tools: binding wire, cover blocks, chairs, lap length, IS 456 checks.
+features.6_title: Works offline
+features.6_text: No net at site? Make the estimate, site measurement and MB without internet. Photos and saves go up when the net comes back.
+features.7_title: Site measurement & MB
+features.7_text: Record what was built, with stamped photos (village, work, GPS, date and time). Kachu MB with For Records and carry-forward, then the bill.
+features.8_title: Bills, letters, diary
+features.8_text: 21 No. P.A. Form, Bill and Completion Certificate, forwarding letters to DEE and Audit, and your daily tour diary.
+features.9_title: RTI sahayak and SO SOP
+features.9_text: Help for RTI replies and a step-by-step SOP of a Gram Panchayat work, from estimate to bill, for new AAEs.
 
 === 6b. MORE IN SO+ (small grid under the feature cards) ===
 more.headline: Also in SO+
@@ -139,21 +139,21 @@ more.9_title: Pipe sizes in mm or inch
 more.9_text: Enter pipe size the way your office writes it.
 more.10_title: Your data stays private
 more.10_text: Other users cannot see your estimates, bills or site photos; photos open only through short-lived private links.
-more.coming_soon: *Now in SO+ Works:* Compound Wall, Bore and Pumping Machinery, Shed (MDM) and the other works that were coming soon. Is a work missing? Add it as Other in My Formats.
+more.coming_soon: *New in SO+:* 32 works, district SOR for all districts, 3D and AR, steel BBS, Steel Tools and offline working. Is a work missing? Add it as Other in My Formats.
 
 === 6c. SO+ WORKS (section after Features) ===
 works.eyebrow: SO+ Works
 works.headline: One estimate builder for every village work
 works.gujarati_line: દરેક કામ માટે એક જ એસ્ટિમેટ.
 works.intro: SO+ Works is the new estimate screen inside SO+. Set up the items of a work once in My Formats, then every estimate, site measurement, kachu MB and bill of that work follows them.
-works.types_title: 22 works ready to set up
-works.types_list: CC Road · Paver Block · Gutter Line · Pipe Line · Compound Wall · Shed (MDM) · Protection Wall · Bore and Pumping Machinery · Only Bore · Only Pumping Machinery · Hand Pump · Havado (Cattle Trough) · Room · Pipe Culvert · Box Culvert · Smashan · Toilet · Rain Water Harvesting · Sump · Water Tank · Parab · Damar Road · and Other (your own work)
+works.types_title: 32 works ready to set up
+works.types_list: CC Road · Paver Block · Gutter Line · Pipe Line · Compound Wall · Shed · Protection Wall · Check Dam · Bore and Pumping Machinery · Only Bore · Only Pumping Machinery · Hand Pump · Havado (Cattle Trough) · Room · Pipe Culvert · Box Culvert · Smashan (Crematorium) · Toilet · Rain Water Harvesting · Sump · Water Tank · Parab · Damar Road · Library · Community Hall · Community Toilet · Open Gutter Line · Bus Stand · Pankhighar / Chabutaro · Pravesh Dwar · Tar Fencing · Precast Wall · and Other (your own work)
 works.1_title: SOR of your district
-works.1_text: Upload your district SOR in My Formats; once the team sets it up, every user of the district uses it. Until then the Kheda R&B SOR 2024-25 is used.
+works.1_text: The R&B SOR of your district is already in SO+ for all 33 districts. Districts with two SORs (Surat) let you choose.
 works.2_title: Your own items
 works.2_text: Add SOR items or a rate analysis (RA) item, choose For Record, add GST and change any rate.
 works.3_title: Office-style sheets
-works.3_text: Estimate (Face Sheet), Abstract, Measurement, Lead, and Testing, RA, Drawing and Site Plan sheets where needed.
+works.3_text: Estimate (Face Sheet), Recapitulation for sub estimates, Abstract, Measurement line by line, Lead, RA, BBS, Testing and Drawing sheets.
 works.4_title: Site, MB and bill
 works.4_text: From the estimate to site measurement, kachu MB, and a bill with 21 No. P.A. Form and Completion Certificate.
 works.5_title: Forwarding letter
@@ -162,8 +162,8 @@ works.6_title: Diary and Agency hisab
 works.6_text: Daily diary, plus a hisab of the bills saved for each agency.
 works.7_title: Stamped site photos
 works.7_text: Photos carry taluka, village, work, GPS and date-time, and print in the MB.
-works.8_title: Made for the phone
-works.8_text: The screens fit a phone as well as a computer; Excel and PDF are made right in your browser.
+works.8_title: Phone, computer, offline
+works.8_text: The screens fit a phone as well as a computer, and keep working without internet.
 works.note: Every saved estimate stays on your dashboard, so you can open it, change it and download it again.
 
 === 7. OUTPUT FORMATS (Excel + PDF) ===
@@ -220,11 +220,11 @@ who.disclaimer_box: *You stay in charge.* SO+ is a drafting and calculation aid.
 faq.eyebrow: FAQ
 faq.headline: Common questions
 faq.q1: Do I need to install anything?
-faq.a1: No. SO+ runs in your browser on a phone or computer. You need an internet connection, because the Excel and PDF files are made on the SO+ server.
+faq.a1: No. SO+ runs in the browser on a phone or computer; you can also add it to your Home Screen as an app. Open it once with internet, and after that estimates, site measurement and MB work without internet too.
 faq.q2: How do I get an account?
-faq.a2: Tap *Sign up* and enter your email, a password, name, designation, mobile, district and taluka. You can start using SO+ straight away; no approval is needed. SO+ is free for now.
+faq.a2: Tap *Sign up* and enter your email, a password, name, designation, recruitment batch, mobile, district and taluka. You can start using SO+ straight away; no approval is needed. SO+ is free for now.
 faq.q3: Which SOR does SO+ use?
-faq.a3: The R&B and GWSSB SOR of your district, including 1% labour cess. Upload your SOR in My Formats; the SO+ team sets it up and all users of the district use it. Until then the Kheda SOR is used. Each item shows its SOR reference.
+faq.a3: The R&B SOR of your district (all 33 districts are in SO+), GWSSB and Sinchai SOR, with 1% labour cess where it applies. Each item shows its SOR reference.
 faq.q4: Can I change an item, rate or GST?
 faq.a4: Yes. In Dashboard › My Formats open the work, change items, rates, For Record or additions, and press Save My Format. Every new estimate uses it. You can also change any value in the downloaded Excel.
 faq.q5: Is the estimate ready to submit as-is?
