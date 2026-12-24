@@ -103,11 +103,11 @@ features.1_text: CC Road, Paver Block, Gutter, Pipe Line, Compound Wall, Check D
 features.2_title: SOR of every district
 features.2_text: R&B SOR of all 33 districts (Ahmedabad and Rajkot city, Surat 1 and 2 too), GWSSB and Sinchai SOR, with lead from Statement-5. Each item shows its SOR reference.
 features.3_title: 3D of every structure
-features.3_text: Turn and zoom the work in 3D: brick, plaster, paint or steel view. Change a size in 3D and the estimate amount changes with it.
+features.3_text: Turn and zoom the work in 3D: brick, plaster, paint or steel view, the steel step by step and full screen. Change a size in 3D and the estimate amount changes with it.
 features.4_title: AR on site
 features.4_text: See the work in its real size on the ground through the phone camera (Android and iPhone), at 1:1 or smaller.
 features.5_title: Drawing and steel BBS
-features.5_text: Plan, section and elevation with dimension lines for each work, and a bar bending schedule for every RCC part. Steel Tools: binding wire, cover blocks, chairs, lap length, IS 456 checks.
+features.5_text: Plan, section and elevation with dimension lines for each work, and a bar bending schedule for every RCC part. Steel Tools: binding wire, cover blocks, chairs, lap length, IS 456 checks. Material and days: cement, sand, metal, steel and bricks of the work, the days it takes and its cost at your local rates.
 features.6_title: Works offline
 features.6_text: No net at site? Make the estimate, site measurement and MB without internet. Photos and saves go up when the net comes back.
 features.7_title: Site measurement & MB
@@ -139,7 +139,7 @@ more.9_title: Pipe sizes in mm or inch
 more.9_text: Enter pipe size the way your office writes it.
 more.10_title: Your data stays private
 more.10_text: Other users cannot see your estimates, bills or site photos; photos open only through short-lived private links.
-more.coming_soon: *New in SO+:* 32 works, district SOR for all districts, 3D and AR, steel BBS, Steel Tools and offline working. Is a work missing? Add it as Other in My Formats.
+more.coming_soon: *New in SO+:* Material and days, 3D steel step by step, 32 works, district SOR for all districts, 3D and AR, steel BBS, Steel Tools and offline working. Is a work missing? Add it as Other in My Formats.
 
 === 6c. SO+ WORKS (section after Features) ===
 works.eyebrow: SO+ Works
