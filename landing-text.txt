@@ -17,8 +17,8 @@
 # ============================================================
 
 === 0. PAGE (browser tab + Google search) ===
-meta.title: SO+ · Estimates, 3D, site measurement, MB and bills for 32 Taluka Panchayat works, for Gujarat AAEs
-meta.description: SO+ turns a short form into a ready Taluka Panchayat-format estimate with drawing, steel BBS and 3D, site measurement, kachu MB, bill and forwarding letter for CC Road, Paver Block, Compound Wall, Bus Stand, Community Hall and 32 works in all, as Excel and PDF. Works offline. Built for Gujarat Taluka Panchayat AAEs.
+meta.title: SO+ · Estimates, 3D, site measurement, MB and bills for 33 Taluka Panchayat works, for Gujarat AAEs
+meta.description: SO+ turns a short form into a ready Taluka Panchayat-format estimate with drawing, steel BBS and 3D, site measurement, kachu MB, bill and forwarding letter for CC Road, Paver Block, Compound Wall, Bus Stand, Community Hall and 33 works in all, as Excel and PDF. Works offline. Built for Gujarat Taluka Panchayat AAEs.
 
 === 1. HEADER (top bar) ===
 header.brand_tagline: WORKS & ESTIMATES
@@ -31,7 +31,7 @@ header.cta: Start free
 
 === 2. HERO ===
 hero.badge: For Gujarat Taluka Panchayat AAEs
-hero.headline: Government-format estimates, 3D and bills for *32 village works*, in minutes
+hero.headline: Government-format estimates, 3D and bills for *33 village works*, in minutes
 hero.headline_more: Set up your items once in My Formats, then every estimate takes two minutes.
 hero.gujarati_line: ફોર્મ ભરો, એસ્ટિમેટ તૈયાર.
 hero.intro: Set up the items of each work once from your district SOR. Then fill a short form: SO+ prepares the full estimate with drawing and steel BBS, the 3D of the work, site measurement, kachu MB, bill and forwarding letter, ready as Excel and PDF.
@@ -98,7 +98,7 @@ how.step3_text: Save the estimate. It stays in My Estimates on the dashboard: op
 features.eyebrow: Features
 features.headline: Everything an AAE prepares for a village work
 features.intro: From the first estimate to the final bill, in one place.
-features.1_title: 32 types of work
+features.1_title: 33 types of work
 features.1_text: CC Road, Paver Block, Gutter, Pipe Line, Compound Wall, Check Dam, Bore and Pump, Room, Library, Community Hall, Community Toilet, Bus Stand, Smashan, Water Tank, Pravesh Dwar, Tar Fencing and more, plus your own work.
 features.2_title: SOR of every district
 features.2_text: R&B SOR of all 33 districts (Ahmedabad and Rajkot city, Surat 1 and 2 too), GWSSB and Sinchai SOR, with lead from Statement-5. Each item shows its SOR reference.
@@ -139,15 +139,15 @@ more.9_title: Pipe sizes in mm or inch
 more.9_text: Enter pipe size the way your office writes it.
 more.10_title: Your data stays private
 more.10_text: Other users cannot see your estimates, bills or site photos; photos open only through short-lived private links.
-more.coming_soon: *New in SO+:* Material and days, 3D steel step by step, 32 works, district SOR for all districts, 3D and AR, steel BBS, Steel Tools and offline working. Is a work missing? Add it as Other in My Formats.
+more.coming_soon: *New in SO+:* Material and days, 3D steel step by step, 33 works, district SOR for all districts, 3D and AR, steel BBS, Steel Tools and offline working. Is a work missing? Add it as Other in My Formats.
 
 === 6c. SO+ WORKS (section after Features) ===
 works.eyebrow: SO+ Works
 works.headline: One estimate builder for every village work
 works.gujarati_line: દરેક કામ માટે એક જ એસ્ટિમેટ.
 works.intro: SO+ Works is the new estimate screen inside SO+. Set up the items of a work once in My Formats, then every estimate, site measurement, kachu MB and bill of that work follows them.
-works.types_title: 32 works ready to set up
-works.types_list: CC Road · Paver Block · Gutter Line · Pipe Line · Compound Wall · Shed · Protection Wall · Check Dam · Bore and Pumping Machinery · Only Bore · Only Pumping Machinery · Hand Pump · Havado (Cattle Trough) · Room · Pipe Culvert · Box Culvert · Smashan (Crematorium) · Toilet · Rain Water Harvesting · Sump · Water Tank · Parab · Damar Road · Library · Community Hall · Community Toilet · Open Gutter Line · Bus Stand · Pankhighar / Chabutaro · Pravesh Dwar · Tar Fencing · Precast Wall · and Other (your own work)
+works.types_title: 33 works ready to set up
+works.types_list: CC Road · Paver Block · Gutter Line · Pipe Line · Compound Wall · Shed · Protection Wall · Check Dam · Bore and Pumping Machinery · Only Bore · Only Pumping Machinery · Hand Pump · Havado (Cattle Trough) · Room · Pipe Culvert · Box Culvert · Smashan (Crematorium) · Toilet · Rain Water Harvesting · Sump · Water Tank · Parab · Damar Road · Library · Community Hall · Community Toilet · Open Gutter Line · Bus Stand · Pankhighar / Chabutaro · Van Vishram Kutir · Pravesh Dwar · Tar Fencing · Precast Wall · and Other (your own work)
 works.1_title: SOR of your district
 works.1_text: The R&B SOR of your district is already in SO+ for all 33 districts. Districts with two SORs (Surat) let you choose.
 works.2_title: Your own items
